@@ -28,6 +28,10 @@ python3 ghunt.py email larry@google.com
 python3 sherlock username
 ```
 
+### Browser-based username research
+
+[UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
+
 # Twitter
 ### Info User
 [SocialBearing](https://socialbearing.com/search/user)
